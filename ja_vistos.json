@@ -4390,5 +4390,65 @@
     "nome": "Chick-fil-A",
     "cidade": "Springdale",
     "primeiro_visto": "2026-11-27"
+  },
+  {
+    "place_id": "ChIJ_Z4-pK0EyYcR2V6zrV_wZNM",
+    "nome": "Pizza Hut",
+    "cidade": "Bella Vista",
+    "primeiro_visto": "2026-11-29"
+  },
+  {
+    "place_id": "ChIJVcC_o2ADyYcRCc46YWIBZEU",
+    "nome": "Dairy Queen Grill & Chill",
+    "cidade": "Bella Vista",
+    "primeiro_visto": "2026-11-29"
+  },
+  {
+    "place_id": "ChIJLa3Lq6kEyYcR8HAkhQ39t7w",
+    "nome": "Subway",
+    "cidade": "Bella Vista",
+    "primeiro_visto": "2026-11-29"
+  },
+  {
+    "place_id": "ChIJd5mOMKwEyYcRwWEkW-BlXBI",
+    "nome": "Sonic Drive-In",
+    "cidade": "Bella Vista",
+    "primeiro_visto": "2026-11-29"
+  },
+  {
+    "place_id": "ChIJRyRnPekDyYcRLqK8gW2zpuo",
+    "nome": "Casey's",
+    "cidade": "Bella Vista",
+    "primeiro_visto": "2026-11-29"
+  },
+  {
+    "place_id": "ChIJqw7mlQcFyYcRsbfkB0gp5hE",
+    "nome": "Fresh Sushilay",
+    "cidade": "Bella Vista",
+    "primeiro_visto": "2026-11-29"
+  },
+  {
+    "place_id": "ChIJmauuvakEyYcRQUO3M0dRYIY",
+    "nome": "Casey's",
+    "cidade": "Bella Vista",
+    "primeiro_visto": "2026-11-29"
+  },
+  {
+    "place_id": "ChIJKW5c9kobyYcRe-ZAT4p5xJ8",
+    "nome": "Mai Chinese Food Trailer (Food Truck)",
+    "cidade": "Bella Vista",
+    "primeiro_visto": "2026-11-29"
+  },
+  {
+    "place_id": "ChIJMVKmWwADyYcRr6Kk55wiTxM",
+    "nome": "Papa Mike",
+    "cidade": "Bella Vista",
+    "primeiro_visto": "2026-11-29"
+  },
+  {
+    "place_id": "ChIJTRDFFLAtyYcR2FmdB10x0gM",
+    "nome": "The Yellow Bucket Fried Tacos",
+    "cidade": "Eureka Springs",
+    "primeiro_visto": "2026-11-29"
   }
 ]
