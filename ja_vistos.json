@@ -4450,5 +4450,47 @@
     "nome": "The Yellow Bucket Fried Tacos",
     "cidade": "Eureka Springs",
     "primeiro_visto": "2026-11-29"
+  },
+  {
+    "place_id": "ChIJDwbCf9oRyYcREQoiFtug0q0",
+    "nome": "Playa Bowls",
+    "cidade": "Rogers",
+    "primeiro_visto": "2026-12-01"
+  },
+  {
+    "place_id": "ChIJNWMUkxUbyYcRv0Tu7MHSf4w",
+    "nome": "Bentonville Town Square",
+    "cidade": "Bentonville",
+    "primeiro_visto": "2026-12-01"
+  },
+  {
+    "place_id": "ChIJbdqvqkYQyYcRFgXpJPYg22A",
+    "nome": "Bistro 301",
+    "cidade": "Bentonville",
+    "primeiro_visto": "2026-12-01"
+  },
+  {
+    "place_id": "ChIJWRlQMGqpyYcRvwWujTUyZ08",
+    "nome": "K'Zolis",
+    "cidade": "Centerton",
+    "primeiro_visto": "2026-12-01"
+  },
+  {
+    "place_id": "ChIJd9EVbwCjyYcRzzZLS9n9ooc",
+    "nome": "McDonald’s",
+    "cidade": "Siloam Springs",
+    "primeiro_visto": "2026-12-01"
+  },
+  {
+    "place_id": "ChIJ9x1JhEBwyYcRq9OulZS8tMQ",
+    "nome": "Casey's",
+    "cidade": "Farmington",
+    "primeiro_visto": "2026-12-01"
+  },
+  {
+    "place_id": "ChIJUaQPTnxvyYcRs2mY3dYiba8",
+    "nome": "Bartholomew’s Brisket N Burgers",
+    "cidade": "Prairie Grove",
+    "primeiro_visto": "2026-12-01"
   }
 ]
