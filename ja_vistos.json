@@ -4558,5 +4558,71 @@
     "nome": "Crescent Hotel and Spa",
     "cidade": "Eureka Springs",
     "primeiro_visto": "2026-12-02"
+  },
+  {
+    "place_id": "ChIJWYST4f1vyYcR6-OSVFbGRlM",
+    "nome": "HomeGrown - Fayetteville",
+    "cidade": "Fayetteville",
+    "primeiro_visto": "2026-12-03"
+  },
+  {
+    "place_id": "ChIJk1xcSKlvyYcR7swsIamN2Hw",
+    "nome": "Jimmy's Egg",
+    "cidade": "Fayetteville",
+    "primeiro_visto": "2026-12-03"
+  },
+  {
+    "place_id": "ChIJqXUjyYJvyYcRSfPCz1QXO7s",
+    "nome": "Hangar 54 Pizza",
+    "cidade": "Fayetteville",
+    "primeiro_visto": "2026-12-03"
+  },
+  {
+    "place_id": "ChIJAeTpWCtryYcRiZ-NrySzc7k",
+    "nome": "La Favorita Supermarket",
+    "cidade": "Springdale",
+    "primeiro_visto": "2026-12-03"
+  },
+  {
+    "place_id": "ChIJfcaA2PEQyYcRoIXWfEANnQw",
+    "nome": "IHOP",
+    "cidade": "Rogers",
+    "primeiro_visto": "2026-12-03"
+  },
+  {
+    "place_id": "ChIJi3JkvCSjyYcRMk5RJaMSi2s",
+    "nome": "EL REY BAR & GRILL",
+    "cidade": "Siloam Springs",
+    "primeiro_visto": "2026-12-03"
+  },
+  {
+    "place_id": "ChIJ60XXxyqjyYcR_9CTeci6lIQ",
+    "nome": "Chick-fil-A",
+    "cidade": "Siloam Springs",
+    "primeiro_visto": "2026-12-03"
+  },
+  {
+    "place_id": "ChIJBSqAmM-jyYcRGNyWhNZ0l8s",
+    "nome": "Krispy Krunchy Chicken",
+    "cidade": "Siloam Springs",
+    "primeiro_visto": "2026-12-03"
+  },
+  {
+    "place_id": "ChIJw4nVfbNByYcR4JkP7-03zrU",
+    "nome": "Wholesome Smoothies",
+    "cidade": "Lowell",
+    "primeiro_visto": "2026-12-03"
+  },
+  {
+    "place_id": "ChIJOUoVUWptyYcRZXPCFDgek7w",
+    "nome": "Ozark Mountain Bagel Co. at Johnson Mill",
+    "cidade": "Johnson",
+    "primeiro_visto": "2026-12-03"
+  },
+  {
+    "place_id": "ChIJR4ovUnMZyYcR28_DYuQ3DuE",
+    "nome": "Taco Bell",
+    "cidade": "Pea Ridge",
+    "primeiro_visto": "2026-12-03"
   }
 ]
