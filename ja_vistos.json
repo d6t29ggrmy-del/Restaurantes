@@ -4636,5 +4636,23 @@
     "nome": "IncaLicious",
     "cidade": "Centerton",
     "primeiro_visto": "2026-12-05"
+  },
+  {
+    "place_id": "ChIJpRug0lQbyYcRoUg2afTHzoQ",
+    "nome": "Big Box Karaoke Bentonville",
+    "cidade": "Bentonville",
+    "primeiro_visto": "2026-12-06"
+  },
+  {
+    "place_id": "ChIJZY8eioEVyYcRezDR7Vvvf4w",
+    "nome": "Isabella’s Bakery",
+    "cidade": "Lowell",
+    "primeiro_visto": "2026-12-06"
+  },
+  {
+    "place_id": "ChIJdRP-xkVryYcR1gx4In7mvjk",
+    "nome": "FEROZ THE AFGHAN RESTAURANT",
+    "cidade": "Johnson",
+    "primeiro_visto": "2026-12-06"
   }
 ]
