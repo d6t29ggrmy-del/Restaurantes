@@ -4654,5 +4654,23 @@
     "nome": "FEROZ THE AFGHAN RESTAURANT",
     "cidade": "Johnson",
     "primeiro_visto": "2026-12-06"
+  },
+  {
+    "place_id": "ChIJL3Edtz5wyYcR-k8YkHaL6lE",
+    "nome": "McDonald's",
+    "cidade": "Farmington",
+    "primeiro_visto": "2026-12-08"
+  },
+  {
+    "place_id": "ChIJ6cwSg0BwyYcRTb4DPWXMdKs",
+    "nome": "Dairy Queen Grill & Chill",
+    "cidade": "Farmington",
+    "primeiro_visto": "2026-12-08"
+  },
+  {
+    "place_id": "ChIJ0VbKhFR5yYcRJ6yocIzQeWE",
+    "nome": "Rowdy Rooster Steakhouse",
+    "cidade": "Prairie Grove",
+    "primeiro_visto": "2026-12-08"
   }
 ]
