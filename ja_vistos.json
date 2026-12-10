@@ -4672,5 +4672,23 @@
     "nome": "Rowdy Rooster Steakhouse",
     "cidade": "Prairie Grove",
     "primeiro_visto": "2026-12-08"
+  },
+  {
+    "place_id": "ChIJPTs8RigbyYcRrUYPCCkKFcM",
+    "nome": "For The love",
+    "cidade": "Bentonville",
+    "primeiro_visto": "2026-12-10"
+  },
+  {
+    "place_id": "ChIJjXLypil6yYcRy38sA0kgQXI",
+    "nome": "Frederick's One Stop",
+    "cidade": "Prairie Grove",
+    "primeiro_visto": "2026-12-10"
+  },
+  {
+    "place_id": "ChIJkcmGOwDTzocRZwW3fqQyjL8",
+    "nome": "Area 479",
+    "cidade": "Eureka Springs",
+    "primeiro_visto": "2026-12-10"
   }
 ]
