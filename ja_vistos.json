@@ -4690,5 +4690,23 @@
     "nome": "Area 479",
     "cidade": "Eureka Springs",
     "primeiro_visto": "2026-12-10"
+  },
+  {
+    "place_id": "ChIJA6xM5DtvyYcRv9Biodv4_D4",
+    "nome": "West End Bar",
+    "cidade": "Fayetteville",
+    "primeiro_visto": "2026-12-11"
+  },
+  {
+    "place_id": "ChIJff1LL1hvyYcRagS2cYiuZoU",
+    "nome": "Yancey's Dickson Street Dogs",
+    "cidade": "Fayetteville",
+    "primeiro_visto": "2026-12-11"
+  },
+  {
+    "place_id": "ChIJT9WeW0BwyYcR1T8rAHGYc6w",
+    "nome": "Taco Bell",
+    "cidade": "Farmington",
+    "primeiro_visto": "2026-12-11"
   }
 ]
