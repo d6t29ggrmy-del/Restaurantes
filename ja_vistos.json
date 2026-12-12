@@ -4708,5 +4708,35 @@
     "nome": "Taco Bell",
     "cidade": "Farmington",
     "primeiro_visto": "2026-12-11"
+  },
+  {
+    "place_id": "ChIJ9XwdqBlryYcRtdr5oqFKCUg",
+    "nome": "McDonald's",
+    "cidade": "Springdale",
+    "primeiro_visto": "2026-12-12"
+  },
+  {
+    "place_id": "ChIJlxbIL4sPyYcRWTELYwDIqDY",
+    "nome": "Taco Bell",
+    "cidade": "Centerton",
+    "primeiro_visto": "2026-12-12"
+  },
+  {
+    "place_id": "ChIJB5g9lDWViogR9gyRBXzI_Hg",
+    "nome": "Southern flavor",
+    "cidade": "Cave Springs",
+    "primeiro_visto": "2026-12-12"
+  },
+  {
+    "place_id": "ChIJl4pOjTtwyYcRDW7kbd-ciL0",
+    "nome": "Kenji express Farmington",
+    "cidade": "Farmington",
+    "primeiro_visto": "2026-12-12"
+  },
+  {
+    "place_id": "ChIJaQ8FB4_TzocRDZA3q5Nsnnk",
+    "nome": "Catered Creations",
+    "cidade": "Eureka Springs",
+    "primeiro_visto": "2026-12-12"
   }
 ]
