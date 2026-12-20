@@ -4738,5 +4738,17 @@
     "nome": "Catered Creations",
     "cidade": "Eureka Springs",
     "primeiro_visto": "2026-12-12"
+  },
+  {
+    "place_id": "ChIJqdmOYWwRyYcRut_UWDn0jyw",
+    "nome": "Raising Cane's Chicken Fingers",
+    "cidade": "Bentonville",
+    "primeiro_visto": "2026-12-20"
+  },
+  {
+    "place_id": "ChIJGdsHXgATyYcRrnVKfz_GWHc",
+    "nome": "Fillup Dinner",
+    "cidade": "Lowell",
+    "primeiro_visto": "2026-12-20"
   }
 ]
