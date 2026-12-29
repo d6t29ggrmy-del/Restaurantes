@@ -4828,5 +4828,17 @@
     "nome": "The Commons Bar/Café",
     "cidade": "Fayetteville",
     "primeiro_visto": "2026-12-26"
+  },
+  {
+    "place_id": "ChIJKaJQVdRtyYcRfrPhmjzExv8",
+    "nome": "Stone Mill Bread & Cafe - Springdale",
+    "cidade": "Springdale",
+    "primeiro_visto": "2026-12-29"
+  },
+  {
+    "place_id": "ChIJySvxqvwbyYcR6h0q3PbPq4s",
+    "nome": "Stoic Brews Alternative",
+    "cidade": "Bentonville",
+    "primeiro_visto": "2026-12-29"
   }
 ]
